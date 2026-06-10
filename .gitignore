@@ -56,6 +56,8 @@ Thumbs.db
 screenshots/
 tools/
 x-plug-mobileagent/
+Reference/x-plug/mobileagent/
+Reference/Open-AutoGLM/phone_agent.egg-info/
 companion_app/.gradle/
 companion_app/**/build/
 

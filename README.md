@@ -214,9 +214,15 @@ OR previous action clicked reply/comment/message/search and keyboard appears
 │       └── chat_app_agent_architecture.md
 ├── companion_app/             # Android screen capture + WebRTC companion
 ├── docs/assets/               # README diagrams
+├── Reference/                 # upstream and external reference projects
+│   ├── Open-AutoGLM/
+│   └── x-plug/
 ├── tools/platform-tools/      # local ADB tools
 └── README.md
 ```
+
+`Reference/` is a research shelf. GUIShow's active runtime path is `mobile_agent/`
+and `companion_app/`.
 
 ## Quick Start
 
