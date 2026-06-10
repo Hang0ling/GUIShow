@@ -1,0 +1,41 @@
+<svg width="1280" height="520" viewBox="0 0 1280 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="520" fill="#08090B"/>
+  <rect x="1" y="1" width="1278" height="518" stroke="#262A31" stroke-width="2"/>
+  <g opacity="0.5">
+    <path d="M0 104H1280" stroke="#151922"/>
+    <path d="M0 208H1280" stroke="#151922"/>
+    <path d="M0 312H1280" stroke="#151922"/>
+    <path d="M0 416H1280" stroke="#151922"/>
+    <path d="M160 0V520" stroke="#151922"/>
+    <path d="M320 0V520" stroke="#151922"/>
+    <path d="M480 0V520" stroke="#151922"/>
+    <path d="M640 0V520" stroke="#151922"/>
+    <path d="M800 0V520" stroke="#151922"/>
+    <path d="M960 0V520" stroke="#151922"/>
+    <path d="M1120 0V520" stroke="#151922"/>
+  </g>
+  <rect x="72" y="66" width="238" height="388" rx="34" fill="#0F1117" stroke="#303744" stroke-width="3"/>
+  <rect x="94" y="104" width="194" height="308" rx="18" fill="#EDEFF2"/>
+  <rect x="112" y="128" width="158" height="16" rx="8" fill="#D0D4DA"/>
+  <rect x="112" y="166" width="118" height="14" rx="7" fill="#BFC5CE"/>
+  <rect x="112" y="198" width="144" height="14" rx="7" fill="#BFC5CE"/>
+  <rect x="112" y="230" width="96" height="14" rx="7" fill="#BFC5CE"/>
+  <rect x="112" y="286" width="158" height="62" rx="12" fill="#111318"/>
+  <path d="M132 317H250" stroke="#EDEFF2" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="191" cy="435" r="10" fill="#303744"/>
+  <path d="M355 260C430 198 505 198 580 260C655 322 730 322 805 260" stroke="#F1F5F9" stroke-width="10" stroke-linecap="round"/>
+  <path d="M355 260C430 198 505 198 580 260C655 322 730 322 805 260" stroke="#7DD3FC" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="355" cy="260" r="8" fill="#E11D48"/>
+  <circle cx="580" cy="260" r="8" fill="#F8FAFC"/>
+  <circle cx="805" cy="260" r="8" fill="#22C55E"/>
+  <text x="870" y="166" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="78" font-weight="800" letter-spacing="2">GUIShow</text>
+  <text x="870" y="226" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="500">The cold hand inside the phone.</text>
+  <text x="870" y="288" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="22">ADB first. Deep link before vision. Brain speaks. Ghost hand executes.</text>
+  <rect x="870" y="332" width="102" height="34" rx="6" fill="#111827" stroke="#334155"/>
+  <text x="888" y="355" fill="#E2E8F0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700">L0 ADB</text>
+  <rect x="988" y="332" width="126" height="34" rx="6" fill="#111827" stroke="#334155"/>
+  <text x="1006" y="355" fill="#E2E8F0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700">Deep Link</text>
+  <rect x="1130" y="332" width="78" height="34" rx="6" fill="#111827" stroke="#334155"/>
+  <text x="1148" y="355" fill="#E2E8F0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700">VLM</text>
+  <text x="870" y="410" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="18">Screenshot-first agents are already late.</text>
+</svg>

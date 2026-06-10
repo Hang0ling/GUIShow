@@ -1,0 +1,70 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#090A0D"/>
+  <text x="64" y="74" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800">GUIShow Architecture</text>
+  <text x="64" y="108" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="18">Task queue, layered execution, external brain speech, human takeover.</text>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#64748B"/>
+    </marker>
+    <style>
+      .box { fill:#10131A; stroke:#334155; stroke-width:2; }
+      .hot { fill:#181114; stroke:#E11D48; stroke-width:2; }
+      .blue { fill:#0B1520; stroke:#38BDF8; stroke-width:2; }
+      .green { fill:#0B1711; stroke:#22C55E; stroke-width:2; }
+      .label { fill:#F8FAFC; font:700 18px Inter, Arial, sans-serif; }
+      .sub { fill:#94A3B8; font:500 13px Inter, Arial, sans-serif; }
+      .edge { stroke:#64748B; stroke-width:2; marker-end:url(#arrow); }
+    </style>
+  </defs>
+  <rect class="box" x="64" y="158" width="210" height="86" rx="10"/>
+  <text class="label" x="92" y="194">Users / Business</text>
+  <text class="sub" x="92" y="220">goals, policies, accounts</text>
+  <rect class="box" x="64" y="310" width="210" height="86" rx="10"/>
+  <text class="label" x="94" y="346">External Brain</text>
+  <text class="sub" x="94" y="372">strategy and exact text</text>
+  <rect class="blue" x="352" y="224" width="240" height="112" rx="12"/>
+  <text class="label" x="392" y="264">Dynamic Task Queue</text>
+  <text class="sub" x="392" y="292">user_id, priority, waiting</text>
+  <text class="sub" x="392" y="314">long tasks yield the foreground</text>
+  <rect class="hot" x="670" y="224" width="238" height="112" rx="12"/>
+  <text class="label" x="718" y="264">Ghost Hand Agent</text>
+  <text class="sub" x="718" y="292">route, execute, verify</text>
+  <text class="sub" x="718" y="314">never writes speech alone</text>
+  <rect class="box" x="984" y="136" width="220" height="72" rx="10"/>
+  <text class="label" x="1034" y="166">L0 ADB</text>
+  <text class="sub" x="1022" y="190">tap, swipe, keyevent</text>
+  <rect class="box" x="984" y="226" width="220" height="72" rx="10"/>
+  <text class="label" x="1014" y="256">L1 Deep Link</text>
+  <text class="sub" x="1010" y="280">intent, app URL, search</text>
+  <rect class="box" x="984" y="316" width="220" height="72" rx="10"/>
+  <text class="label" x="1012" y="346">L2 UI Cache</text>
+  <text class="sub" x="1022" y="370">resource-id, bounds</text>
+  <rect class="box" x="984" y="406" width="220" height="72" rx="10"/>
+  <text class="label" x="1018" y="436">L3 OCR / CV</text>
+  <text class="sub" x="1018" y="460">probe, keyboard, state</text>
+  <rect class="box" x="984" y="496" width="220" height="72" rx="10"/>
+  <text class="label" x="1024" y="526">L4 VLM</text>
+  <text class="sub" x="1008" y="550">only when structure fails</text>
+  <rect class="green" x="984" y="586" width="220" height="72" rx="10"/>
+  <text class="label" x="1006" y="616">L5 Human Takeover</text>
+  <text class="sub" x="1028" y="640">touch interrupts AI</text>
+  <rect class="box" x="670" y="438" width="238" height="98" rx="12"/>
+  <text class="label" x="710" y="476">Input Context?</text>
+  <text class="sub" x="708" y="504">EditText, IME, keyboard, CV</text>
+  <rect class="blue" x="352" y="456" width="240" height="98" rx="12"/>
+  <text class="label" x="398" y="494">Speech Request</text>
+  <text class="sub" x="394" y="522">purpose = next_utterance</text>
+  <rect class="box" x="670" y="590" width="238" height="72" rx="10"/>
+  <text class="label" x="722" y="620">Android Phone</text>
+  <text class="sub" x="720" y="644">GUI, keyboard, apps</text>
+  <line class="edge" x1="274" y1="201" x2="352" y2="260"/>
+  <line class="edge" x1="274" y1="353" x2="352" y2="300"/>
+  <line class="edge" x1="592" y1="280" x2="670" y2="280"/>
+  <line class="edge" x1="908" y1="280" x2="984" y2="262"/>
+  <line class="edge" x1="908" y1="320" x2="984" y2="352"/>
+  <line class="edge" x1="789" y1="336" x2="789" y2="438"/>
+  <line class="edge" x1="670" y1="505" x2="592" y2="505"/>
+  <line class="edge" x1="472" y1="456" x2="472" y2="336"/>
+  <line class="edge" x1="789" y1="536" x2="789" y2="590"/>
+  <line class="edge" x1="984" y1="622" x2="908" y2="622"/>
+</svg>

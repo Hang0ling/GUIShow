@@ -54,6 +54,10 @@ Thumbs.db
 *.log
 /tmp/
 screenshots/
+tools/
+x-plug-mobileagent/
+companion_app/.gradle/
+companion_app/**/build/
 
 # Keep old files during transition
 call_model.py
